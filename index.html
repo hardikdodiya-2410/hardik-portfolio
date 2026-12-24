@@ -1,347 +1,225 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hardik Dodiya - Web Developer Portfolio</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0V4LLanw2qksYuRlEzO+tcaEPQogQ0KaoGN26/zrn20ImR1DfuLWnOo7aBA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-    
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
-<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hardik Dodiya — PHP Laravel &amp; AI-Assisted Developer</title>
+<meta name="description" content="Hardik Dodiya is a PHP Laravel developer at Ocean MNC in Ahmedabad, India, building web apps with Claude Code, Devin and AI APIs.">
+<meta name="theme-color" content="#080808">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hardik Dodiya — PHP Laravel &amp; AI-Assisted Developer">
+<meta property="og:description" content="Laravel products, shipped faster with AI-assisted development.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23080808'/%3E%3Ccircle cx='40' cy='26' r='16' fill='%23fff'/%3E%3Crect x='10' y='30' width='30' height='24' fill='%23080808' stroke='%23fff' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Hardik Dodiya","jobTitle":"PHP Laravel Developer","worksFor":{"@type":"Organization","name":"Ocean MNC"},"email":"hardikdodiya2410@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Ahmedabad","addressRegion":"Gujarat","addressCountry":"IN"},"sameAs":["https://github.com/hardikdodiya-2410","https://www.linkedin.com/in/hardik-dodiya-79b7592b2"]}</script>
+<script>try{var s=localStorage.getItem('theme');document.documentElement.dataset.theme=s||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark')}catch(e){document.documentElement.dataset.theme='dark'}</script>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>tailwind.config={theme:{extend:{colors:{bg:'var(--bg)',fg:'var(--fg)',mid:'var(--mid)',soft:'var(--soft)',line:'var(--line)',card:'var(--card)'},fontFamily:{d:['"Bricolage Grotesque"','system-ui','sans-serif'],m:['"JetBrains Mono"','ui-monospace','monospace']}}}}</script>
+<script src="https://cdn.jsdelivr.net/npm/react@18.3.1/umd/react.production.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/react-dom@18.3.1/umd/react-dom.production.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/htm@3.1.1/dist/htm.umd.js"></script>
+<noscript><style>.rv,.ln>span{opacity:1!important;transform:none!important}</style></noscript>
+<style>
+:root{--bg:#fff;--fg:#080808;--mid:#6b6b6b;--soft:#3d3d3d;--line:rgba(8,8,8,.18);--card:#f1f1f1;--ease:cubic-bezier(.16,1,.3,1);color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#080808;--fg:#fff;--mid:#777;--soft:#D0D0D0;--line:rgba(255,255,255,.2);--card:#111;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#080808;--fg:#fff;--mid:#777;--soft:#D0D0D0;--line:rgba(255,255,255,.2);--card:#111;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:var(--fg);font-family:'JetBrains Mono',ui-monospace,monospace;overflow-x:hidden;transition:background .5s,color .5s}
+:focus-visible{outline:2px solid var(--fg);outline-offset:4px}
+.skip{position:fixed;left:12px;top:-60px;z-index:300;background:var(--fg);color:var(--bg);padding:10px 16px;transition:top .2s}.skip:focus{top:12px}
+.out{color:transparent;-webkit-text-stroke:1.5px var(--fg)}
+.ln{display:block;overflow:hidden;padding-bottom:.06em}.ln>span{display:block;transform:translateY(108%)}
+.ready .ln>span{transform:none;transition:transform 1.2s var(--ease)}.ready .ln:nth-child(2)>span{transition-delay:.12s}
+.fd{opacity:0;transform:translateY(16px)}.ready .fd{opacity:1;transform:none;transition:all 1s var(--ease) .5s}
+.rv{opacity:0;transform:translateY(48px);transition:opacity 1s var(--ease) var(--d,0s),transform 1s var(--ease) var(--d,0s)}.rv.in{opacity:1;transform:none}
+.spin{animation:spin 20s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.fl{animation:fl 6s ease-in-out infinite}@keyframes fl{50%{transform:translateY(-12px)}}
+.mq{display:flex;width:max-content;animation:mq 28s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+.blink{animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
+@keyframes dr{to{stroke-dashoffset:0}}
+.lay{transition:transform .4s var(--ease);transform:translate(calc(var(--mx,0)*var(--k)*1px),calc(var(--my,0)*var(--k)*1px))}
+.btn{transition:transform .35s var(--ease),background .3s,color .3s}.btn:hover{transform:translateY(-3px)}.btn:active{transform:scale(.95)}
+.card-art{transition:background .5s,color .5s}
+.act{background:var(--fg)!important;color:var(--bg)!important}
+.bgfx{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;background-image:radial-gradient(var(--line) 1px,transparent 1px);background-size:32px 32px}
+.bgfx i{position:absolute;border-radius:50%;background:var(--fg);opacity:.07;filter:blur(50px);animation:drift 16s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(70px,-90px) scale(1.35)}}
+.logo{transition:transform .6s var(--ease)}a:hover>.logo{transform:rotate(-12deg) scale(1.08)}
+.pop{animation:pop .35s var(--ease)}@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.96)}}
+.inp{width:100%;background:transparent;border:1px solid var(--line);padding:12px 14px;font:inherit;font-size:14px;color:var(--fg)}.inp:focus{border-color:var(--fg);outline:none}.inp option{background:var(--bg);color:var(--fg)}
+@media (max-width:767px){.rv{transform:translateY(60px) scale(.96)}.rv.in{transform:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv,.ln>span,.fd{opacity:1;transform:none}}
+</style>
 </head>
-<body class="animated-bg">
-
-    <nav id="navbar" class="navbar-custom fixed w-full z-50 py-4">
-        <div class="container mx-auto px-4 flex justify-between items-center">
-            <a class="text-white font-bold text-3xl" href="#">Hardik.dev</a>
-            <button class="text-gray-700 md:hidden focus:outline-none" id="navbar-toggler">
-                <i class="fas fa-bars text-2xl"></i>
-            </button>
-            <div class="hidden md:flex flex-col md:flex-row md:space-x-8" id="navbarNav">
-                <a class="nav-link-custom text-lg font-medium" href="#about">About</a>
-                <a class="nav-link-custom text-lg font-medium" href="#skills">Skills</a>
-                <a class="nav-link-custom text-lg font-medium" href="#projects">Projects</a>
-                <a class="nav-link-custom text-lg font-medium" href="#contact">Contact</a>
-            </div>
-        </div>
-    </nav>
-
-    <div id="mobile-navbar-overlay" class="fixed inset-0 bg-opacity-90 z-40 hidden md:hidden flex flex-col items-center justify-center space-y-8">
-        <button class="absolute top-4 right-4 text-gray-700 text-3xl" id="close-navbar-overlay">
-            <i class="fas fa-times"></i>
-        </button>
-        <a class="text-gray-800 text-3xl font-medium hover:text-accent transition duration-300" href="#about">About</a>
-        <a class="text-gray-800 text-3xl font-medium hover:text-accent transition duration-300" href="#skills">Skills</a>
-        <a class="text-gray-800 text-3xl font-medium hover:text-accent transition duration-300" href="#projects">Projects</a>
-        <a class="text-gray-800 text-3xl font-medium hover:text-accent transition duration-300" href="#contact">Contact</a>
-    </div>
-
-    <header class="min-h-screen flex items-center justify-center text-center px-4 pt-16">
-        <div class="container mx-auto animate-fade-in">
-            <p class="text-xl md:text-2xl text-accent mb-4 animate-on-scroll">Hi, my name is</p>
-            <h1 class="text-5xl md:text-7xl font-extrabold text-white mb-4 animate-on-scroll">Hardik Dodiya</h1>
-            <h2 class="text-3xl md:text-5xl font-bold text-white mb-8 animate-on-scroll">
-                I am a <span id="typed-text" class="cursor"></span>
-            </h2>
-            <p class="text-lg md:text-xl max-w-3xl mx-auto text-gray-200 mb-10 animate-on-scroll">
-                A BCA graduate with a strong interest in web development and programming, seeking an opportunity to launch my career in the IT field.
-            </p>
-            <a href="#projects" class="btn-primary-custom text-lg animate-on-scroll">
-                View My Work <i class="fas fa-arrow-right ml-2"></i>
-            </a>
-        </div>
-    </header>
-
-    <section id="about" class="py-20 px-4">
-        <div class="container mx-auto animate-on-scroll">
-            <h2 class="text-4xl font-bold text-center mb-12 section-title-bg" style="width: 100%;">About Me</h2>
-            <div class="flex flex-col md:flex-row items-center md:space-x-12">
-                <div class="md:w-1/3 mb-8 md:mb-0 animate-on-scroll">
-                    <img src="img/hardik.png" alt="Hardik Dodiya" class="rounded-full w-64 h-64 mx-auto object-cover shadow-lg border-4 border-gray-300">
-                </div>
-                <div class="md:w-2/3 text-lg section-content-text animate-on-scroll">
-                    <p class="mb-4">
-                        I am a BCA graduate with a strong interest in web development and programming. Over time, I have built a good understanding of technologies like HTML, CSS, JavaScript, PHP, and Laravel.
-                    </p>
-                    <p class="mb-4">
-                        I am now seeking an opportunity to launch my career in the IT field, where I can apply my knowledge, work on real-world projects, enhance my skills, and grow as part of a supportive team.
-                    </p>
-                    <h3 class="text-2xl font-semibold mb-4 mt-6 section-title-bg" style="width: 100%;">Education</h3>
-                    <ul class="list-disc list-inside space-y-2">
-                        <li>
-                            <strong>Bachelor Of Computer Application (BCA)</strong><br>
-                            MKBU University | 2022-2025
-                        </li>
-                    </ul>
-                    <h3 class="text-2xl font-semibold mt-6 mb-4 section-title-bg" style="width: 100%;">Professional Experience</h3>
-                    <ul class="list-disc list-inside space-y-2">
-                        <li>
-                            <strong>Web Development Intern</strong><br>
-                            Infinity Softech | 05/2025-06/2025 | Bhavnagar, India<br>
-                            <p class="text-base mt-1">
-                                Worked on front-end and back-end development using HTML, CSS, JavaScript, jQuery, AJAX, Bootstrap, PHP, and Laravel. Built responsive web pages, implemented dynamic features, and contributed to Laravel-based CRUD operations and form validations.
-                            </p>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="skills" class="py-20 px-4">
-        <div class="container mx-auto">
-            <h2 class="text-4xl font-bold text-center mb-12 section-title-bg" style="width: 100%;">My Skills</h2>
-            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-8 justify-items-center">
-                
-                <div class="skill">
-                    <div class="circle" data-percentage="95">
-                        <i class="fab fa-html5 icon"></i>
-                    </div>
-                    <p class="percent-text">95%</p>
-                    <p class="skill-name">HTML</p>
-                </div>
-
-                <div class="skill">
-                    <div class="circle" data-percentage="90">
-                        <i class="fab fa-css3-alt icon"></i>
-                    </div>
-                    <p class="percent-text">90%</p>
-                    <p class="skill-name">CSS</p>
-                </div>
-
-                <div class="skill">
-                    <div class="circle" data-percentage="80">
-                        <i class="fab fa-js icon"></i>
-                    </div>
-                    <p class="percent-text">80%</p>
-                    <p class="skill-name">JavaScript</p>
-                </div>
-
-                <div class="skill">
-                    <div class="circle" data-percentage="80">
-                        <i class="fas fa-code icon"></i>
-                    </div>
-                    <p class="percent-text">80%</p>
-                    <p class="skill-name">jQuery</p>
-                </div>
-
-                <div class="skill">
-                    <div class="circle" data-percentage="85">
-                        <i class="fas fa-random icon"></i>
-                    </div>
-                    <p class="percent-text">85%</p>
-                    <p class="skill-name">AJAX</p>
-                </div>
-
-                <div class="skill">
-                    <div class="circle" data-percentage="95">
-                        <i class="fab fa-php icon"></i>
-                    </div>
-                    <p class="percent-text">95%</p>
-                    <p class="skill-name">PHP</p>
-                </div>
-
-                <div class="skill">
-                    <div class="circle" data-percentage="45">
-                        <i class="fab fa-laravel icon"></i>
-                    </div>
-                    <p class="percent-text">45%</p>
-                    <p class="skill-name">Laravel</p>
-                </div>
-
-                <div class="skill">
-                    <div class="circle" data-percentage="80">
-                        <i class="fab fa-bootstrap icon"></i>
-                    </div>
-                    <p class="percent-text">80%</p>
-                    <p class="skill-name">Bootstrap</p>
-                </div>
-
-                <div class="skill">
-                    <div class="circle" data-percentage="80">
-                        <i class="fas fa-database icon"></i>
-                    </div>
-                    <p class="percent-text">80%</p>
-                    <p class="skill-name">MySQL</p>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-<section id="projects" class="py-20 px-4">
-  <div class="container mx-auto">
-    <h2 class="text-4xl font-bold text-center mb-12 section-title-bg" style="width: 100%;">My Projects</h2>
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-
-      <div class="card-custom p-6 rounded-lg shadow-md">
-        <h3 class="text-2xl font-semibold mb-2 section-title-bg">Clothes Rental System</h3>
-        <p class="text-sm section-content-text mb-4">A simple web application built with PHP and MySQL for renting wedding dresses.</p>
-        <div class="flex flex-wrap gap-2 mb-4">
-          <span class="badge"><i class="fab fa-php"></i> PHP</span>
-          <span class="badge"><i class="fab fa-html5"></i> HTML</span>
-          <span class="badge"><i class="fab fa-css3-alt"></i> CSS</span>
-          <span class="badge"><i class="fab fa-js"></i> JS</span>
-          <span class="badge"><i class="fas fa-database"></i> </span>
-        </div>
-        <a href="https://wah.wuaze.com/" class="btn-primary-custom">Live Demo</a>
-      </div>
-
-
-
-      <div class="card-custom p-6 rounded-lg shadow-md">
-        <h3 class="text-2xl font-semibold mb-2 section-title-bg">Learning Management System</h3>
-        <p class="text-sm section-content-text mb-4">A Laravel-based LMS for managing teachers, students, and results with authentication.</p>
-        <div class="flex flex-wrap gap-2 mb-4">
-          <span class="badge"><i class="fab fa-laravel"></i> Laravel</span>
-          <span class="badge"><i class="fab fa-php"></i> PHP</span>
-          <span class="badge"><i class="fas fa-database"></i> MySQL</span>
-        </div>
-        <button onclick="openModal('lmsModal')" class="btn-primary-custom">View Details</button>
-      </div>
-      <div id="lmsModal" class="modal hidden fixed inset-0 bg-black bg-opacity-60 flex items-center justify-center z-50">
-        <div class="modal-content bg-white rounded-lg p-6 max-w-2xl w-full relative">
-          <button class="absolute top-5 right-5 text-gray-700" style="font-size: large;" onclick="closeModal('lmsModal')">&times;</button>
-          <h3 class="text-2xl font-semibold mb-4">Learning Management System</h3>
-          <div class="swiper mySwiper rounded border overflow-hidden mb-4">
-            <div class="swiper-wrapper">
-                <div class="swiper-slide">
-                <div class="slide-box">
-                <img src="img/lms/login.png" alt="Login Page" class="w-full h-auto" />
-                <p class="text-center mt-2">Login Page – Secure access for admin, students, and teachers.</p>
-                </div>
-                </div>
-
-                <div class="swiper-slide">
-                <div class="slide-box">
-                <img src="img/lms/lms-d.png" alt="Dashboard Page" class="w-full h-auto" />
-                <p class="text-center mt-2">Dashboard – Overview of courses, users, and key metrics.</p>
-                </div>
-                </div>
-
-                <div class="swiper-slide">
-                   <div class="slide-box">  
-                <img src="img/lms/add_user.png" alt="Add User" class="w-full h-auto" />
-                <p class="text-center mt-2">Add User – Admin can create new user profiles with roles.</p>
-                </div>
-                </div>
-
-                <div class="swiper-slide">
-                <div class="slide-box">
-                <img src="img/lms/course.png" alt="Course" class="w-full h-auto" />
-                <p class="text-center mt-2">Courses – Manage all available courses with edit/delete options.</p>
-                </div>
-                </div>
-
-                <div class="swiper-slide">
-                <div class="slide-box">
-                <img src="img/lms/add-course.png" alt="Add Course" class="w-full h-auto" />
-                <p class="text-center mt-2">Add Course – Add new courses with category, duration, and content.</p>
-                </div>
-                </div>
-
-                <div class="swiper-slide">
-                <div class="slide-box">
-                <img src="img/lms/result.png" alt="Result" class="w-full h-auto" />
-                <p class="text-center mt-2">Results – View academic results for each student.</p>
-                </div>
-                </div>
-
-                <div class="swiper-slide">
-                <div class="slide-box">
-                <img src="img/lms/result_create.png" alt="Create Result" class="w-full h-auto" />
-                <p class="text-center mt-2">Create Result – Enter and manage marks for various subjects.</p>
-                </div>
-                </div>
-
-                <div class="swiper-slide">
-                <div class="slide-box">
-                <img src="img/lms/role_per.png" alt="Role Permission" class="w-full h-auto" />
-                <p class="text-center mt-2">Role & Permissions – Set access controls for admin, staff, and students.</p>
-                </div>
-                </div>
-
-                <div class="swiper-slide">
-                <div  class="slide-box">
-                <img src="img/lms/user.png" alt="User Management" class="w-full h-auto" />
-                <p class="text-center mt-2">User Management – View and edit user details.</p>
-                </div>
-                </div>
-
-                <div class="swiper-slide">
-                <div  class="slide-box">
-                <img src="img/lms/student_profiles.png" alt="Student Profile" class="w-full h-auto" />
-                <p class="text-center mt-2">Student Profiles – View enrolled students and their academic details.</p>
-                </div>
-            </div>
-
-                <div class="swiper-slide">
-                <div  class="slide-box">
-                <img src="img/lms/student_view_coourse.png" alt="Student Course View" class="w-full h-auto" />
-                <p class="text-center mt-2">Student View – How students see their available courses.</p>
-                </div>
-            </div>
-
-            </div>
-            </div>
-               <div class="swiper-pagination"></div>
-                <div class="swiper-button-prev"></div>
-                <div class="swiper-button-next"></div>
-            </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-    <section id="contact" class="py-20">
-  <div class="max-w-4xl mx-auto px-4">
-    <h2 class="text-4xl font-bold text-center mb-10 section-title-bg" style="width: 100%;">Contact Me</h2>
-
-    <div class="shadow-xl p-8 md:p-12" style="background-color: var(--bg-section-alt); border-radius: 0.5rem;">
-      <p class="text-lg text-gray-700 mb-6 text-center">
-        I'm always open to new opportunities and collaborations. Feel free to reach out!
-      </p>
-
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-gray-800 mb-8 text-center">
-        <div>
-          <i class="fas fa-envelope text-blue-600 text-2xl mb-2"></i>
-          <p><a href="mailto:hardikdodiya2410@gmail.com" class="hover:underline">hardikdodiya2410@gmail.com</a></p>
-        </div>
-        <div>
-          <i class="fas fa-phone text-blue-600 text-2xl mb-2"></i>
-          <p><a href="tel:+917285008403" class="hover:underline">+91 72850 08403</a></p>
-        </div>
-        <div>
-          <i class="fas fa-map-marker-alt text-blue-600 text-2xl mb-2"></i>
-          <p>Bhavnagar, Gujarat, India</p>
-        </div>
-      </div>
-
-      <div class="flex justify-center space-x-6">
-        <a href="https://github.com/hardikdodiya-2410" target="_blank" class="text-gray-700 hover:text-blue-600 text-3xl transition">
-          <i class="fab fa-github"></i>
-        </a>
-        <a href="https://www.linkedin.com/in/hardik-dodiya-79b7592b2" target="_blank" class="text-gray-700 hover:text-blue-600 text-3xl transition">
-          <i class="fab fa-linkedin"></i>
-        </a>
-      </div>
-    </div>
-  </div>
-</section>
-
-    <footer class="bg-gray-200 text-gray-700 py-8 text-center">
-        <div class="container mx-auto px-4">
-            <p>&copy; 2025 Hardik Dodiya. All rights reserved.</p>
-            
-        </div>
-    </footer>
-
-    <script src="js/script.js"></script>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="root"></div>
+<script>
+const {useState,useEffect,useRef}=React;const h=htm.bind(React.createElement);
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches,touch=matchMedia('(hover:none)').matches;
+/* ===== CONTENT: edit this object to update the site ===== */
+const SITE={
+ words:['PHP','Laravel','Claude Code','Devin','AI APIs','MySQL','React','Tailwind'],
+ jobs:[['Ocean MNC','PHP Laravel Developer','Present · 1.2 yrs','Building and maintaining Laravel applications end to end: MySQL design, APIs and responsive interfaces. Using Claude Code and Devin for builds, reviews and refactors, and wiring AI APIs into product features.'],
+  ['Infinity Softech','Web Development Intern','May–Jun 2025','Built responsive pages, Laravel CRUD features and form validation across front end and back end.'],
+  ['MKBU University','Bachelor of Computer Application','2022–2025','Core computing foundation in programming, databases and web development.']],
+ projects:[{t:'Clothes Rental System',d:'A web application for renting wedding dresses, with catalogue, booking and admin tools.',tags:['PHP','MySQL','JavaScript','CSS'],url:'https://wah.wuaze.com/',f:[]},
+  {t:'Learning Management System',d:'A Laravel LMS for teachers, students and results, with login and role-based access.',tags:['Laravel','PHP','MySQL'],url:'',f:['Login for admin, teachers and students','Dashboard with courses and key numbers','Add and manage users and roles','Create courses with category and duration','Enter marks and view student results','Student view of available courses']}],
+ skills:[['AI-assisted',['Claude Code','Devin','AI API integration','Prompt engineering','Streaming responses']],['Back end',['PHP','Laravel','MySQL','REST APIs','Authentication']],['Front end',['HTML','CSS','JavaScript','jQuery','AJAX','Bootstrap','Tailwind CSS','React']]],
+ contact:[['Phone','+91 72850 08403','tel:+917285008403'],['Location','Ahmedabad, Gujarat, India'],['GitHub','hardikdodiya-2410','https://github.com/hardikdodiya-2410'],['LinkedIn','hardik-dodiya','https://www.linkedin.com/in/hardik-dodiya-79b7592b2']]};
+/* ===== helpers ===== */
+function Reveal({as='div',className='',d=0,children}){const r=useRef();
+ useEffect(()=>{const o=new IntersectionObserver(([e])=>{if(e.isIntersecting){r.current.classList.add('in');o.disconnect()}},{threshold:.12});o.observe(r.current);return()=>o.disconnect()},[]);
+ return h`<${as} ref=${r} className=${'rv '+className} style=${{'--d':d+'s'}}>${children}<//>`}
+const Star=({c=''})=>h`<svg viewBox="0 0 24 24" className=${'w-7 h-7 shrink-0 '+c} aria-hidden="true"><path fill="currentColor" d="M12 0l2.4 9.6L24 12l-9.6 2.4L12 24l-2.4-9.6L0 12l9.6-2.4z"/></svg>`;
+function Loader({onDone}){
+ const [p,setP]=useState(0),[out,setOut]=useState(false),[gone,setGone]=useState(false);
+ useEffect(()=>{const t0=performance.now(),dur=rm?150:1800;let loaded=document.readyState==='complete',time=false,fin=false,raf;
+  const end=()=>{if(fin)return;fin=true;setP(100);setOut(true);onDone();setTimeout(()=>setGone(true),1200)};
+  const chk=()=>{if(time&&loaded)end()};const l=()=>{loaded=true;chk()};addEventListener('load',l);
+  const f=()=>{const v=Math.min((performance.now()-t0)/dur,1);setP(Math.round(v*100));if(v<1)raf=requestAnimationFrame(f);else{time=true;chk()}};raf=requestAnimationFrame(f);
+  const to=setTimeout(end,4500);return()=>{cancelAnimationFrame(raf);clearTimeout(to);removeEventListener('load',l)}},[]);
+ if(gone)return null;
+ const st={strokeDasharray:1,strokeDashoffset:1,animation:'dr 1.4s cubic-bezier(.16,1,.3,1) .1s forwards'};
+ return h`<div role="status" className="fixed inset-0 z-[200] grid place-items-center" style=${{background:'#080808',color:'#fff',transform:out?'translateY(-100%)':'none',transition:'transform 1s cubic-bezier(.16,1,.3,1)'}}>
+  <div className="text-center"><svg viewBox="0 0 48 48" width="104" height="104" fill="none" stroke="#fff" strokeWidth="1.8" strokeLinejoin="round" strokeLinecap="round" aria-hidden="true"><rect x="2" y="2" width="44" height="44" rx="10" pathLength="1" style=${st}/><path pathLength="1" style=${st} d="M12 14v20M12 24h9M21 14v20M27 14h3a10 10 0 0 1 0 20h-3z"/></svg>
+   <p className="mt-5 text-xs tracking-[.3em]" style=${{color:'#777'}} aria-hidden="true">${p}%</p><span className="sr-only">Loading portfolio</span></div></div>`}
+/* ===== graphics ===== */
+function HeroArt(){
+ const r=useRef();
+ useEffect(()=>{if(touch||rm)return;const m=e=>{r.current.style.setProperty('--mx',(e.clientX/innerWidth-.5).toFixed(2));r.current.style.setProperty('--my',(e.clientY/innerHeight-.5).toFixed(2))};addEventListener('pointermove',m,{passive:true});return()=>removeEventListener('pointermove',m)},[]);
+ const L=(w,y,o=1)=>h`<rect x="104" y=${y} width=${w} height="7" fill="var(--fg)" opacity=${o}/>`;
+ return h`<div ref=${r} className="relative w-full max-w-[520px] mx-auto text-fg"><svg viewBox="0 0 520 560" className="w-full h-auto fl" role="img" aria-label="Abstract composition: a code window over a large circle">
+  <defs><pattern id="dt" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.7" fill="currentColor"/></pattern><pattern id="sp" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="2.4" height="9" fill="currentColor"/></pattern></defs>
+  <g className="lay" style=${{'--k':-18}}><rect x="20" y="30" width="300" height="360" fill="url(#dt)" opacity=".4"/><circle cx="340" cy="200" r="168" fill="currentColor"/><circle cx="340" cy="200" r="198" fill="none" stroke="currentColor" strokeDasharray="2 9" strokeWidth="2"/></g>
+  <g className="lay" style=${{'--k':14}}><rect x="372" y="360" width="128" height="150" fill="url(#sp)"/><path d="M60 70h28M74 56v28" stroke="currentColor" strokeWidth="3"/><path d="M440 60h28M454 46v28" stroke="currentColor" strokeWidth="3"/><circle cx="420" cy="500" r="0"/></g>
+  <g className="lay" style=${{'--k':30}}><rect x="64" y="240" width="348" height="230" fill="var(--bg)" stroke="currentColor" strokeWidth="3"/><path d="M64 276h348" stroke="currentColor" strokeWidth="3"/>
+   <circle cx="86" cy="258" r="6" fill="currentColor"/><circle cx="108" cy="258" r="6" fill="none" stroke="currentColor" strokeWidth="2"/><circle cx="130" cy="258" r="6" fill="none" stroke="currentColor" strokeWidth="2"/>
+   <text x="104" y="312" fontFamily="JetBrains Mono,monospace" fontSize="15" fill="var(--mid)">// Hardik.php</text>${L(150,330)}${L(210,350,.6)}${L(120,370)}${L(190,390,.6)}${L(80,410)}<rect x="188" y="404" width="9" height="19" fill="var(--fg)" className="blink"/></g>
+ </svg>
+ <div className="absolute -left-2 bottom-4 md:-left-8 w-28 h-28 md:w-36 md:h-36 bg-fg text-bg rounded-full grid place-items-center"><svg viewBox="0 0 200 200" className="spin absolute inset-0" aria-hidden="true"><defs><path id="cp" d="M100 100m-74 0a74 74 0 1 1 148 0a74 74 0 1 1-148 0"/></defs><text fontSize="17" letterSpacing="3.5" fill="currentColor" fontFamily="JetBrains Mono,monospace"><textPath href="#cp">PHP • LARAVEL • AI-ASSISTED •</textPath></text></svg><span className="font-d font-extrabold text-2xl">HD</span></div></div>`}
+function ProjArt({i}){
+ const A=[h`<g><path d="M200 40a14 14 0 1 1 14 14v10l96 64H90l96-64V54" fill="none" stroke="currentColor" strokeWidth="4"/><path d="M110 150h180l24 70H86z" fill="currentColor"/><circle cx="330" cy="70" r="26" fill="none" stroke="currentColor" strokeWidth="3"/><circle cx="60" cy="190" r="14" fill="currentColor"/></g>`,
+  h`<g><path d="M200 50l120 50-120 50-120-50z" fill="currentColor"/><path d="M130 130v44c0 22 140 22 140 0v-44" fill="none" stroke="currentColor" strokeWidth="4"/><path d="M320 100v70" stroke="currentColor" strokeWidth="4"/><rect x="40" y="190" width="70" height="14" fill="currentColor"/><rect x="40" y="212" width="46" height="14" fill="none" stroke="currentColor" strokeWidth="3"/></g>`][i%2];
+ return h`<svg viewBox="0 0 400 250" className="w-full h-full" aria-hidden="true"><defs><pattern id=${'d'+i} width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="currentColor"/></pattern></defs><rect width="400" height="250" fill=${'url(#d'+i+')'} opacity=".18"/>${A}</svg>`}
+/* ===== sections ===== */
+const Head=({n,t})=>h`<${Reveal} className="flex items-end justify-between gap-6 mb-10 md:mb-16"><h2 className="font-d font-extrabold uppercase tracking-tighter leading-[.85]" style=${{fontSize:'clamp(3rem,10vw,8rem)'}}>${t}</h2><span className="out font-d font-extrabold leading-none" aria-hidden="true" style=${{fontSize:'clamp(3rem,10vw,8rem)'}}>${n}</span><//>`;
+function Nav({dark,toggle}){
+ const [open,setOpen]=useState(false),[sc,setSc]=useState(0);
+ useEffect(()=>{const f=()=>setSc(scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight));addEventListener('scroll',f,{passive:true});const k=e=>e.key==='Escape'&&setOpen(false);addEventListener('keydown',k);return()=>{removeEventListener('scroll',f);removeEventListener('keydown',k)}},[]);
+ const L=[['about','About'],['work','Experience'],['projects','Projects'],['skills','Skills'],['collab','Collab'],['contact','Contact']];
+ return h`<header className="fixed top-0 inset-x-0 z-[100] border-b border-line backdrop-blur-lg" style=${{paddingTop:'env(safe-area-inset-top,0px)',background:'color-mix(in srgb,var(--bg) 78%,transparent)'}}>
+  <div className="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
+   <a href="#top" className="font-d font-extrabold text-xl tracking-tighter flex items-center gap-2" aria-label="Hardik Dodiya, home"><${Logo}/><span className="hidden sm:inline">HARDIK DODIYA</span></a>
+   <nav id="nav" aria-label="Main" className=${'md:flex gap-8 text-sm '+(open?'fixed inset-x-0 top-0 pt-24 pb-10 px-6 flex flex-col gap-2 bg-bg border-b border-line -z-10 font-d font-extrabold text-4xl uppercase tracking-tighter':'hidden')} onClick=${e=>e.target.tagName==='A'&&setOpen(false)}>
+    ${L.map(l=>h`<a key=${l[0]} href=${'#'+l[0]} className="text-mid hover:text-fg transition-colors">${l[1]}</a>`)}</nav>
+   <div className="flex gap-2"><button onClick=${toggle} aria-label=${'Switch to '+(dark?'light':'dark')+' theme'} title="Switch theme (T)" className="btn w-10 h-10 border border-line rounded-full grid place-items-center hover:bg-fg hover:text-bg"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+   <button className="md:hidden btn w-10 h-10 border border-line rounded-full grid place-items-center" aria-label="Menu" aria-expanded=${open} aria-controls="nav" onClick=${()=>setOpen(!open)}><svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" strokeWidth="1.8" aria-hidden="true"><path d=${open?'M6 6l12 12M18 6L6 18':'M4 9h16M4 15h16'}/></svg></button></div></div>
+  <div aria-hidden="true" className="absolute left-0 -bottom-px h-px w-full bg-fg origin-left" style=${{transform:`scaleX(${sc})`}}/></header>`}
+function Hero(){
+ return h`<div id="top" className="relative min-h-[100svh] pt-28 pb-16 flex items-center overflow-hidden"><div className="max-w-6xl mx-auto px-5 w-full grid md:grid-cols-[1.25fr_1fr] gap-10 items-center">
+  <div><p className="fd text-xs tracking-[.2em] uppercase text-mid mb-6 flex items-center gap-3"><span className="w-10 h-px bg-fg"/>PHP Laravel · AI-assisted · Ahmedabad</p>
+   <h1 className="font-d font-extrabold uppercase tracking-tighter leading-[.84]" style=${{fontSize:'clamp(3.6rem,13.5vw,10.5rem)'}} aria-label="Hardik Dodiya"><span className="ln" aria-hidden="true"><span>Hardik</span></span><span className="ln out" aria-hidden="true"><span>Dodiya</span></span></h1>
+   <p className="fd mt-8 max-w-md text-soft leading-relaxed">Laravel developer at Ocean MNC. I build web products, and use Claude Code, Devin and AI APIs to ship faster and add smart features.</p>
+   <div className="fd mt-8 flex flex-wrap gap-3 text-sm"><a href="#projects" className="btn px-7 py-4 bg-fg text-bg font-medium">View projects →</a><a href="#contact" className="btn px-7 py-4 border border-fg">Say hello</a></div></div>
+  <div className="fd"><${HeroArt}/></div></div></div>`}
+function Marquee(){
+ const W=[...SITE.words,...SITE.words];
+ return h`<div aria-hidden="true" className="-rotate-2 scale-105 bg-fg text-bg py-4 overflow-hidden my-10"><div className="mq">${[...W,...W].map((w,i)=>h`<span key=${i} className="flex items-center gap-8 pr-8 font-d font-extrabold uppercase tracking-tighter whitespace-nowrap" style=${{fontSize:'clamp(2rem,6vw,4rem)'}}>${w}<${Star}/></span>`)}</div></div>`}
+function About(){return h`<section id="about" className="py-24 md:py-36"><div className="max-w-6xl mx-auto px-5 grid md:grid-cols-[200px_1fr] gap-6"><p className="text-xs tracking-[.2em] uppercase text-mid">01 — About</p>
+ <${Reveal}><p className="font-d font-medium leading-[1.15] tracking-tight" style=${{fontSize:'clamp(1.6rem,4vw,3.1rem)'}}>Laravel developer with <span className="bg-fg text-bg px-2">1.2 years</span> at Ocean MNC. With Claude Code I plan, write and review changes; with Devin I hand off scoped tasks; with AI APIs I add <span className="out">chat, summaries</span> and smart search.</p><//></div></section>`}
+function Work(){return h`<section id="work" className="py-24 border-t border-line"><div className="max-w-6xl mx-auto px-5"><${Head} n="02" t="Experience"/>
+ ${SITE.jobs.map((j,i)=>h`<${Reveal} key=${i} d=${i*.08} className="group grid md:grid-cols-[220px_1fr_1.2fr] gap-3 md:gap-8 py-8 px-4 -mx-4 border-t border-line hover:bg-fg hover:text-bg transition-colors duration-300">
+  <p className="text-xs text-mid group-hover:text-bg">${j[2]}</p><div><h3 className="font-d font-extrabold text-3xl tracking-tighter">${j[0]}</h3><p className="text-sm mt-1">${j[1]}</p></div><p className="text-sm text-mid group-hover:text-bg leading-relaxed">${j[3]}</p><//>`)}</div></section>`}
+function Projects(){
+ const ref=useRef();
+ useEffect(()=>{if(!touch)return;const o=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('act',e.isIntersecting)),{rootMargin:'-35% 0px -35% 0px'});ref.current.querySelectorAll('.art').forEach(a=>o.observe(a));return()=>o.disconnect()},[]);
+ return h`<section id="projects" className="py-24 border-t border-line"><div ref=${ref} className="max-w-6xl mx-auto px-5"><${Head} n="03" t="Projects"/>
+ ${SITE.projects.map((p,i)=>h`<${Reveal} as="article" key=${i} className="group grid md:grid-cols-2 gap-8 md:gap-14 items-center py-10 border-t border-line">
+  <div className=${'art card-art aspect-[8/5] border border-fg bg-card group-hover:bg-fg group-hover:text-bg p-4 '+(i%2?'md:order-2':'')}><${ProjArt} i=${i}/></div>
+  <div><p className="text-xs tracking-[.2em] text-mid">0${i+1}</p><h3 className="font-d font-extrabold uppercase tracking-tighter leading-[.9] my-3" style=${{fontSize:'clamp(2rem,4.6vw,3.6rem)'}}>${p.t}</h3><p className="text-soft text-sm leading-relaxed max-w-md">${p.d}</p>
+   <ul className="flex flex-wrap gap-2 my-6 list-none">${p.tags.map((t,k)=>h`<li key=${t} className=${'text-xs px-3 py-1 border border-fg '+(k%2?'rotate-2':'-rotate-2')+' hover:bg-fg hover:text-bg transition-colors'}>${t}</li>`)}</ul>
+   ${p.url&&h`<a href=${p.url} target="_blank" rel="noopener" className="btn inline-block px-6 py-3 bg-fg text-bg text-sm">Live demo ↗</a>`}
+   ${p.f.length>0&&h`<details><summary className="cursor-pointer text-sm underline underline-offset-4">Features</summary><ul className="mt-4 space-y-2 text-sm text-soft list-['→_'] pl-5">${p.f.map(f=>h`<li key=${f}>${f}</li>`)}</ul></details>`}</div><//>`)}</div></section>`}
+function Skills(){return h`<section id="skills" className="py-24 border-t border-line"><div className="max-w-6xl mx-auto px-5"><${Head} n="04" t="Skills"/>
+ <div className="grid md:grid-cols-3 gap-4">${SITE.skills.map((s,i)=>h`<${Reveal} key=${i} d=${i*.1} className=${'p-7 border border-fg '+(i===0?'bg-fg text-bg':'')}><h3 className="font-d font-extrabold uppercase text-2xl tracking-tighter mb-5 flex justify-between">${s[0]}<${Star} c="w-5 h-5"/></h3><div className="flex flex-wrap gap-2">${s[1].map((x,k)=>h`<span key=${x} className=${'text-xs px-3 py-1 border border-current '+(k%2?'rotate-1':'-rotate-1')}>${x}</span>`)}</div><//>`)}</div></div></section>`}
+function Contact(){return h`<section id="contact" className="py-24 md:py-36 border-t border-line overflow-hidden"><div className="max-w-6xl mx-auto px-5">
+ <${Reveal}><p className="text-xs tracking-[.2em] uppercase text-mid mb-6">06 — Contact</p><h2 className="font-d font-extrabold uppercase tracking-tighter leading-[.84]" style=${{fontSize:'clamp(3rem,12vw,10rem)'}}>Let’s build<br/><span className="out">something.</span></h2>
+ <a href="mailto:hardikdodiya2410@gmail.com" className="group mt-10 inline-flex items-center gap-4 font-d font-extrabold break-all" style=${{fontSize:'clamp(1.2rem,3.6vw,2.6rem)'}}><span className="underline underline-offset-8 decoration-1">hardikdodiya2410@gmail.com</span><span className="btn shrink-0 grid place-items-center w-12 h-12 rounded-full bg-fg text-bg group-hover:rotate-45 transition-transform" aria-hidden="true">→</span></a><//>
+ <ul className="mt-14 grid sm:grid-cols-2 md:grid-cols-4 gap-6 text-sm list-none">${SITE.contact.map(c=>h`<li key=${c[0]} className="border-t border-fg pt-3"><span className="block text-xs text-mid mb-1">${c[0]}</span>${c[2]?h`<a href=${c[2]} target=${c[2].startsWith('http')?'_blank':undefined} rel="noopener" className="underline underline-offset-4">${c[1]}</a>`:c[1]}</li>`)}</ul></div></section>`}
+/* ===== logo, background, stats ===== */
+const Logo=({s=34})=>h`<svg viewBox="0 0 48 48" width=${s} height=${s} aria-hidden="true" className="logo shrink-0"><rect width="48" height="48" rx="10" fill="var(--fg)"/><path d="M12 14v20M12 24h9M21 14v20M27 14h3a10 10 0 0 1 0 20h-3z" stroke="var(--bg)" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" fill="none"/></svg>`;
+const Bg=()=>h`<div className="bgfx" aria-hidden="true"><i style=${{width:340,height:340,left:'-80px',top:'10%'}}/><i style=${{width:260,height:260,right:'-60px',top:'45%',animationDelay:'-6s'}}/><i style=${{width:300,height:300,left:'35%',bottom:'-120px',animationDelay:'-11s'}}/></div>`;
+function Count({to,s=''}){const [n,setN]=useState(0),r=useRef();
+ useEffect(()=>{const o=new IntersectionObserver(([e])=>{if(!e.isIntersecting)return;o.disconnect();if(rm){setN(to);return}const t0=performance.now(),f=t=>{const v=Math.min((t-t0)/1400,1);setN(+(to*(1-Math.pow(1-v,3))).toFixed(to%1?1:0));if(v<1)requestAnimationFrame(f)};requestAnimationFrame(f)});o.observe(r.current);return()=>o.disconnect()},[]);
+ return h`<span ref=${r}>${n}${s}</span>`}
+function Stats(){const S=[[1.2,'+','Years at Ocean MNC'],[SITE.projects.length,'','Projects shipped'],[SITE.skills.reduce((a,k)=>a+k[1].length,0),'','Tools & skills']];
+ return h`<section aria-label="Highlights" className="py-10 border-y border-line"><div className="max-w-6xl mx-auto px-5 grid grid-cols-3 gap-4">${S.map(x=>h`<div key=${x[2]}><p className="font-d font-extrabold tracking-tighter leading-none" style=${{fontSize:'clamp(2.4rem,8vw,6rem)'}}><${Count} to=${x[0]} s=${x[1]}/></p><p className="text-xs text-mid mt-2">${x[2]}</p></div>`)}</div></section>`}
+/* ===== AI assistant (offline, answers from this list; edit freely) ===== */
+const KB=[
+[/n\+1|eager|lazy/,'N+1 happens when you loop over records and lazy-load a relation for each one. Fix it with eager loading, e.g. Post::with(\'comments\')->get(), and catch it with Laravel Debugbar or Model::preventLazyLoading().'],
+[/eloquent|orm|relationship|model/,'Eloquent is Laravel’s ORM: each table maps to a Model, and relations like hasMany, belongsTo and belongsToMany let you query related data without hand-written joins. Scopes keep filters reusable.'],
+[/middleware/,'Middleware filters requests before they reach a controller, for example auth, role checks or throttling. Create one with php artisan make:middleware and attach it to routes or route groups.'],
+[/migration|seed|factory/,'Migrations are version control for your database schema: php artisan migrate applies them, migrate:rollback undoes them. Seeders and factories load test data.'],
+[/queue|scheduler|cron|background/,'Queues move slow work (emails, reports, AI API calls) to background workers: dispatch a Job and run php artisan queue:work. For recurring tasks use the scheduler with one cron entry for schedule:run.'],
+[/auth|sanctum|passport|jwt|login|role|permission|policy/,'Laravel offers Breeze or Fortify for login, Sanctum for API tokens and SPA auth, and Gates/Policies for permissions. Hardik’s LMS uses role-based access for admin, teachers and students.'],
+[/csrf|xss|injection|secur|validat/,'Laravel protects forms with CSRF tokens, prevents SQL injection through parameter binding, and escapes Blade {{ }} output against XSS. Validate every input with Form Requests.'],
+[/mysql|index|slow|optimi|query|database/,'For slow MySQL queries: run EXPLAIN, index columns used in WHERE/JOIN/ORDER BY, select only needed columns, paginate, and remove N+1 patterns.'],
+[/rest|api|json/,'A REST API uses HTTP verbs (GET, POST, PUT/PATCH, DELETE) on resource URLs and returns JSON with correct status codes. In Laravel: Route::apiResource, API Resources for output shape, Sanctum for auth.'],
+[/cache|redis|performance|speed|fast/,'Speed up Laravel with Cache::remember, Redis, php artisan optimize (route/config/view caching), eager loading, and queues for heavy work.'],
+[/php ?8|enum|match|nullsafe/,'PHP 8 adds named arguments, match expressions, enums, constructor promotion, union types and the nullsafe operator ?->, so code is shorter and safer.'],
+[/mvc|structure|folder|architecture/,'Laravel follows MVC: route → controller → model → Blade view. Keep controllers thin, put business logic in service or action classes and validation in Form Requests.'],
+[/git|deploy|server|hosting/,'Use a branch per feature, small commits and pull requests. To deploy Laravel: composer install --no-dev, php artisan migrate --force, then php artisan optimize.'],
+[/hire|freelanc|available|collab|compan|quote|price|cost|inquir/,'Hardik is open to company projects and freelancer collaborations. Use the Collab form on this page with your details and a file link, and the message goes to his email.'],
+[/contact|email|phone|call|location|where|github|linkedin|ahmedabad/,'Email hardikdodiya2410@gmail.com or call +91 72850 08403. Hardik is based in Ahmedabad, Gujarat. GitHub: hardikdodiya-2410.'],
+[/project|clothes|rental|lms|learning|portfolio|built/,'Two projects: a Clothes Rental System (PHP, MySQL, JavaScript, CSS) for wedding dresses with catalogue, booking and admin tools, and a Laravel Learning Management System with role-based login, courses, marks and results.'],
+[/skill|stack|tech|tools|language/,'Back end: PHP, Laravel, MySQL, REST APIs, authentication. Front end: HTML, CSS, JavaScript, jQuery, AJAX, Bootstrap, Tailwind, React. AI-assisted: Claude Code, Devin, AI API integration, prompt engineering, streaming.'],
+[/\bai\b|claude|devin|prompt|stream/,'Hardik uses Claude Code to plan, write and review changes, Devin for scoped tasks, and AI APIs to add chat, summaries and smart search, including streaming responses.'],
+[/experience|ocean|intern|infinity|education|bca|mkbu|study/,'Ocean MNC: PHP Laravel Developer (present, 1.2 years). Infinity Softech: Web Development Intern (May–Jun 2025). MKBU University: Bachelor of Computer Application (2022–2025).'],
+[/who|about|profile|hardik|yourself/,'Hardik Dodiya is a PHP Laravel developer at Ocean MNC with 1.2 years of experience, based in Ahmedabad, Gujarat. He builds Laravel web apps and uses AI tools to ship faster.'],
+[/^(hi|hello|hey)\b/,'Hi! Ask me about Hardik’s profile, projects, skills, or a technical topic like Laravel, MySQL or REST APIs.']];
+const CH=['Projects','Skills','Laravel N+1','Hire Hardik'];
+function Chat(){
+ const [open,setOpen]=useState(false),[msgs,setM]=useState([['b','Hi! I’m Hardik’s assistant. Ask about his profile, projects, or a technical topic.']]),[v,setV]=useState(''),end=useRef();
+ useEffect(()=>{end.current&&end.current.scrollIntoView({block:'nearest'})},[msgs,open]);
+ const ask=q=>{q=q.trim();if(!q)return;const k=KB.find(x=>x[0].test(q.toLowerCase()));setM(m=>[...m,['u',q],['b',k?k[1]:'I don’t have that one yet. Try projects, skills or a Laravel topic, or send your question through the Collab form and Hardik will reply by email.']]);setV('')};
+ return h`<div className="fixed z-[150] right-4 flex flex-col items-end" style=${{bottom:'calc(16px + env(safe-area-inset-bottom,0px))'}}>
+ ${open&&h`<div className="pop mb-3 flex flex-col w-[min(92vw,360px)] h-[min(70svh,460px)] bg-bg border border-fg" role="dialog" aria-label="AI assistant">
+  <div className="flex items-center justify-between px-4 py-3 bg-fg text-bg"><span className="font-d font-extrabold uppercase tracking-tighter">Ask Hardik’s AI</span><button onClick=${()=>setOpen(false)} aria-label="Close chat" className="text-xl leading-none">×</button></div>
+  <div className="flex-1 overflow-y-auto p-3 space-y-2 text-sm" aria-live="polite">${msgs.map((m,i)=>h`<p key=${i} className=${'max-w-[88%] px-3 py-2 leading-relaxed '+(m[0]==='u'?'ml-auto bg-fg text-bg':'border border-line')}>${m[1]}</p>`)}<div ref=${end}/></div>
+  <div className="px-3 pb-2 flex gap-2 overflow-x-auto">${CH.map(c=>h`<button key=${c} onClick=${()=>ask(c)} className="shrink-0 text-xs px-3 py-1 border border-fg hover:bg-fg hover:text-bg">${c}</button>`)}</div>
+  <form onSubmit=${e=>{e.preventDefault();ask(v)}} className="flex border-t border-line"><input value=${v} onChange=${e=>setV(e.target.value)} className="flex-1 min-w-0 bg-transparent px-3 py-3 text-sm outline-none" placeholder="Ask about projects, Laravel…" aria-label="Your question"/><button className="px-4 bg-fg text-bg" aria-label="Send">→</button></form></div>`}
+ <button onClick=${()=>setOpen(!open)} aria-expanded=${open} className="btn inline-flex items-center gap-2 px-5 h-12 bg-fg text-bg rounded-full text-sm"><${Star} c="w-4 h-4 spin"/>Ask AI</button></div>`}
+/* ===== collaborate + inquiry form ===== */
+const TO='hardikdodiya2410@gmail.com';
+const FORM_ENDPOINT=''; /* after hosting send_mail.php, set e.g. '/send_mail.php' to send mail + files directly */
+function Collab(){
+ const [st,setSt]=useState('');
+ const sub=async e=>{e.preventDefault();const f=e.target,fd=new FormData(f),g=k=>fd.get(k)||'',files=[...f.elements['files'].files].map(x=>x.name);
+  if(FORM_ENDPOINT){setSt('Sending…');try{const r=await fetch(FORM_ENDPOINT,{method:'POST',body:fd});setSt(r.ok?'Sent! Hardik will reply to your email soon.':'Could not send. Please email '+TO);if(r.ok)f.reset()}catch(x){setSt('Could not send. Please email '+TO)}return}
+  const sj=`[Portfolio] ${g('topic')} from ${g('name')} (${g('who')})`,b=`Name: ${g('name')}\nEmail: ${g('email')}\nI am: ${g('who')}\nTopic: ${g('topic')}\nBudget/timeline: ${g('budget')}\nFile link: ${g('link')}\nFiles: ${files.join(', ')||'none'}\n\n${g('msg')}`;
+  location.href=`mailto:${TO}?subject=${encodeURIComponent(sj)}&body=${encodeURIComponent(b)}`;setSt(files.length?'Your email app opened. Attach your files there, or add a file link above.':'Your email app opened. Press send.')};
+ const C=[['For companies','Laravel product builds, admin panels, APIs, maintenance and AI-powered features for your team.'],['For freelancers','Co-build client projects, split front end and back end, and share files for code review.'],['For everyone else','Project ideas, questions or file reviews. Send the details and I will reply by email.']];
+ return h`<section id="collab" className="py-24 border-t border-line"><div className="max-w-6xl mx-auto px-5"><${Head} n="05" t="Collab"/>
+ <div className="grid md:grid-cols-[1fr_1.3fr] gap-10">
+  <${Reveal} className="space-y-4">${C.map((c,i)=>h`<div key=${c[0]} className=${'p-6 border border-fg '+(i===0?'bg-fg text-bg':'')}><h3 className="font-d font-extrabold uppercase text-xl tracking-tighter mb-2 flex justify-between">${c[0]}<${Star} c="w-5 h-5 spin"/></h3><p className="text-sm leading-relaxed opacity-80">${c[1]}</p></div>`)}<//>
+  <${Reveal} d=${.1}><form onSubmit=${sub} className="grid gap-3"><input type="text" name="website" tabIndex="-1" autoComplete="off" aria-hidden="true" className="hidden"/>
+   <div className="grid sm:grid-cols-2 gap-3"><input className="inp" name="name" required placeholder="Your name" aria-label="Your name"/><input className="inp" type="email" name="email" required placeholder="Your email" aria-label="Your email"/></div>
+   <div className="grid sm:grid-cols-2 gap-3"><select className="inp" name="who" aria-label="I am a"><option>Company</option><option>Freelancer</option><option>Individual</option><option>Other</option></select><select className="inp" name="topic" aria-label="Topic"><option>Project inquiry</option><option>Collaboration</option><option>Hiring</option><option>File review</option><option>Other</option></select></div>
+   <input className="inp" name="budget" placeholder="Budget / timeline (optional)" aria-label="Budget or timeline"/>
+   <textarea className="inp" name="msg" rows="5" required placeholder="Tell me about your project…" aria-label="Message"/>
+   <input className="inp" type="url" name="link" placeholder="File link (Google Drive, GitHub…)" aria-label="File link"/>
+   <label className="inp block cursor-pointer"><span className="text-mid">Attach files: </span><input type="file" name="files" multiple className="text-xs max-w-full"/></label>
+   <button type="submit" className="btn px-7 py-4 bg-fg text-bg font-medium text-sm text-left">Send inquiry →</button><p role="status" className="text-xs text-mid">${st}</p></form><//></div></div></section>`}
+function App(){
+ const [dark,setDark]=useState(document.documentElement.dataset.theme!=='light');
+ useEffect(()=>{document.documentElement.dataset.theme=dark?'dark':'light';try{localStorage.setItem('theme',dark?'dark':'light')}catch(e){}document.querySelector('meta[name=theme-color]').content=dark?'#080808':'#ffffff'},[dark]);
+ useEffect(()=>{const k=e=>{if(e.key.toLowerCase()==='t'&&!e.metaKey&&!e.ctrlKey&&!e.altKey&&!/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))setDark(d=>!d)};addEventListener('keydown',k);return()=>removeEventListener('keydown',k)},[]);
+ return h`<${React.Fragment}><${Loader} onDone=${()=>document.body.classList.add('ready')}/><${Bg}/><${Nav} dark=${dark} toggle=${()=>setDark(!dark)}/><main id="main"><${Hero}/><${Marquee}/><${About}/><${Stats}/><${Work}/><${Projects}/><${Skills}/><${Collab}/><${Contact}/></main>
+ <footer className="border-t border-line py-8 text-xs text-mid"><div className="max-w-6xl mx-auto px-5 flex justify-between flex-wrap gap-2"><span>© 2026 Hardik Dodiya</span><span>Press T to switch theme</span></div></footer><${Chat}/><//>`}
+ReactDOM.createRoot(document.getElementById('root')).render(h`<${App}/>`);
+</script>
 </body>
 </html>
